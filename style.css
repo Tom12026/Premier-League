@@ -81,10 +81,6 @@ img {
     justify-content: center;
 }
 
-h1 {
-    text-align: center;
-    font-size: 40pt;
-}
 
 a {
     color: white;
@@ -98,3 +94,96 @@ a {
 p {
     margin-bottom: 50px;
 }
+.csapatok div:hover {
+    transform: scale(1.14);
+}
+
+.ars:hover {
+    background-color: red;
+}
+
+.mci:hover {
+    background-color: lightblue;
+}
+
+.bri:hover {
+    background-color: rgb(9, 92, 124) 
+}
+
+.liv:hover {
+    background-color: #FACC15;
+}
+
+.brn:hover {
+    background-color: red;
+}
+
+.bre:hover {
+    background-color: red;
+}
+
+.lee:hover {
+    background-color: yellow;
+}
+
+.tot:hover {
+    background-color: #F1F5F9;
+}
+
+.huc:hover {
+    background-color: orange;
+}
+
+.eve:hover {
+    background-color: blue;
+}
+
+.che:hover {
+    background-color: blue;
+}
+
+.nwc:hover {
+    background-color: lightgray;
+}
+
+.asv:hover {
+    background-color: #670E36;
+}
+
+.nhf:hover {
+    background-color: #F8FAFC;
+}
+
+.ips:hover {
+    background-color: rgb(9, 92, 124);
+}
+
+.cov:hover {
+    background-color: lightgray;
+}
+
+.ful:hover {
+    background-color:#E5E7EB;
+}
+
+.sun:hover {
+    background-color: red;
+}
+
+.utd:hover {
+    background-color: rgb(240, 171, 24);
+}
+
+.pal:hover {
+    background-color: #FBBF24;
+}
+
+h1 {
+    text-align: center;
+    font-size: 50px;
+    color: white;
+}
+
+
+
+
