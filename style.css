@@ -10,7 +10,6 @@ body {
     font-size: 18px;
 }
 
-
 .premlogo {
     text-align: center;
 }
@@ -57,7 +56,6 @@ body {
     color: white;
     padding: 20px;
     margin-top: 20px;
-    text-align: center;
 }
 
 img {
@@ -82,24 +80,21 @@ img {
 }
 
 
-a {
+.link {
     color: white;
     font-size: 40pt;
-    border: 3px solid gold;
+    border: 3px solid rgb(43, 202, 207);
     padding: 15px;
     border-radius: 10px;
 }
 
-
-p {
-    margin-bottom: 50px;
-}
 .csapatok div:hover {
     transform: scale(1.14);
 }
 
 .ars:hover {
     background-color: red;
+    /* cursor: pointer; */
 }
 
 .mci:hover {
@@ -184,6 +179,7 @@ h1 {
     color: white;
 }
 
-
-
+.felkover {
+    font-weight: bold;
+}
 
