@@ -183,3 +183,46 @@ h1 {
     font-weight: bold;
 }
 
+.edzokbal {
+    float: left;
+    margin: 15px;
+    border: 3px solid whitesmoke;
+    border-radius: 15px;
+    width: 200px;
+    
+}
+
+.edzokjobb {
+    float: right;
+    margin: 15px;
+    border: 3px solid whitesmoke;
+    border-radius: 15px;
+    width: 350px;
+}
+
+.edzok1 {
+    background-color: rgb(128, 7, 7);
+    width: 93%;
+    padding: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
+    border-radius: 20px;
+}
+
+.edzok2 {
+    background-color: rgb(184, 29, 29);
+    width: 93%;
+    padding: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+}
+
+.zold{
+    background-color: chartreuse;
+}
+
+.piros{
+    background-color: firebrick;
+}
