@@ -216,6 +216,16 @@ h1 {
     padding: 20px;
     margin-left: auto;
     margin-right: auto;
+    margin-bottom: 30px;
+    border-radius: 20px;
+}
+
+.edzok3 {
+    background-color: rgb(19, 204, 250);
+    width: 93%;
+    padding: 20px;
+    margin-left: auto;
+    margin-right: auto;
     border-radius: 20px;
 }
 
@@ -251,4 +261,7 @@ tr:nth-child(even) {
        tr:nth-child(odd) {
   background-color: lightseagreen;
 }
+}
+#pep {
+    width: 320px;
 }
