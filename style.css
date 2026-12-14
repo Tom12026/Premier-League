@@ -226,6 +226,37 @@ h1 {
     padding: 20px;
     margin-left: auto;
     margin-right: auto;
+    margin-bottom: 30px;
+    border-radius: 20px;
+}
+
+.edzok4 {
+    background-color: rgb(231, 25, 25);
+    width: 93%;
+    padding: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
+    border-radius: 20px;
+}
+
+.edzok5 {
+    background-color: rgb(18, 38, 211);
+    width: 93%;
+    padding: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
+    border-radius: 20px;
+}
+
+.edzok6 {
+     background-color: rgb(18, 38, 211);
+    width: 93%;
+    padding: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
     border-radius: 20px;
 }
 
@@ -264,4 +295,33 @@ tr:nth-child(even) {
 }
 #pep {
     width: 320px;
+}
+
+
+#klopp {
+    width: 220px;
+}
+
+#mourinho {
+    width: 250px;
+}
+
+.edzok1:hover {
+    transform: scale(1.03);
+}
+
+.edzok2:hover {
+    transform: scale(1.03);
+}
+
+.edzok3:hover {
+    transform: scale(1.03);
+}
+
+.edzok4:hover {
+    transform: scale(1.03);
+}
+
+.edzok5:hover {
+    transform: scale(1.03);
 }
